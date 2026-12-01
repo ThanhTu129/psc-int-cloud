@@ -73,7 +73,7 @@ HTML_TEMPLATE = """
     <div class="card">
         <div class="badge">● LIVE ON CLOUD</div>
         <h1>Xin chào, {{ student_name }}!</h1>
-        <p class="subtitle">Varudras, the Final Bringer of the End Times</p>
+        <p class="subtitle">Varudras, the Final Bringer of the End Times.</p>
         
         <div class="metrics">
             <div class="metric-row">
